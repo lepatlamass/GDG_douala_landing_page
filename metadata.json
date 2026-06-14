@@ -1,0 +1,6 @@
+{
+  "name": "GDG Douala - Neon Tokyo",
+  "description": "High-energy tech conference landing page featuring a retroactive Cyberpunk Neon Tokyo theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
